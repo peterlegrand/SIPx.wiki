@@ -1,2 +1,2 @@
-Intro for new people
+Intro for new people 
 [Steps for new functionality](https://github.com/peterlegrand/SIPx/wiki/Steps-for-new-functionality)
