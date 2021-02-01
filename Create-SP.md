@@ -3,7 +3,7 @@
 usp_**ABC**IndexGet  
 usp_**ABC**UpdateGet  
 [usp_**ABC**UpdatePost](https://github.com/peterlegrand/SIPx/wiki/usp_ABCUpdatePost)  
-usp_**ABC**UpdatePostCheck  (similar to createpostcheck)
+usp_**ABC**UpdatePostCheck  (similar to createpostcheck)  
 usp_**ABC**DeleteGet  
 [usp_**ABC**DeletePost](https://github.com/peterlegrand/SIPx/wiki/usp_ABCDeletePost)  
 usp_**ABC**DeletePostCheck  
