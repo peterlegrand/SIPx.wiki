@@ -10,7 +10,7 @@
  9. Copy into source code
 10. Extract master data
 11. Add master data to source
-12. Create SP
+12. [Create SP](https://github.com/peterlegrand/SIPx/wiki/Create-SP)
 13. Create models
 14. Create dataprovider
 15. Create API Controller 
