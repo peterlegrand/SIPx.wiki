@@ -23,3 +23,12 @@ We did look into unit testing by X-Unit. But didn't implement yet.
 As a non-profit, Microsoft provide credits of about 400 USD per month for Azure usage.
 ## Messaging
 At some stage, a messaging / call platform needs to be in integrated with SIP.
+
+# the above choices are made because:
+1. Well accepted technologies
+2. Large support
+3. Clear roadmap
+4. Support for non-profits (Microsoft supports Non-profits as one of the best IT companies)
+5. Current expertise.
+
+We are open for other choices.
