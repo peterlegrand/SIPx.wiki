@@ -20,4 +20,5 @@
 19. Create MVC Controllert
 20. Create Views
 21. [Add UIterms](https://github.com/peterlegrand/SIPx/wiki/Add-UIterms)  
-22. Add menu option
+22. Add menu option  
+23. Add images
