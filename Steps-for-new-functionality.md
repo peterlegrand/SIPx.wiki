@@ -9,10 +9,11 @@
  8. Extract DB script (skip UDF and Stored procedure.) That is, start at Address till procedure
  9. Copy into source code
 10. Extract master data
-11. Create SP
-12. Create models
-13. Create dataprovider
-14. Create API Controller 
-15. Create MVC Controllert
-16. Create Views
-17. Add user terms
+11. Add master data to source
+12. Create SP
+13. Create models
+14. Create dataprovider
+15. Create API Controller 
+16. Create MVC Controllert
+17. Create Views
+18. Add user terms
