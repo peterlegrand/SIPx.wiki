@@ -61,7 +61,7 @@ VALUES (
 	, @UserID
 	, getdate())
 
-	DECLARE @NewProjectMatrixTypeLanguageId int	= scope_identity();
+DECLARE @NewProjectMatrixTypeLanguageId int	= scope_identity();
 
 
 INSERT INTO ChangeLogProjectMatrixTypeLanguages(ColumnId, ChangeTypeId, RecordId, UserId, NewValue, ChangeLogDate)
