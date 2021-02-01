@@ -19,4 +19,5 @@
 18. Add application rights
 19. Create MVC Controllert
 20. Create Views
-21. Add user terms
+21. Add UIterms
+22. Add menu option
