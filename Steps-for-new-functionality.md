@@ -14,6 +14,7 @@
 13. Create models
 14. Create dataprovider
 15. Create API Controller 
-16. Create MVC Controllert
-17. Create Views
-18. Add user terms
+16. Add application rights
+17. Create MVC Controllert
+18. Create Views
+19. Add user terms
