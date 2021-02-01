@@ -12,10 +12,11 @@
 11. Add master data to source
 12. [Create SP](https://github.com/peterlegrand/SIPx/wiki/Create-SP)
 13. Add terms for error messages
-14. Create models
-15. Create dataprovider
-16. Create API Controller 
-17. Add application rights
-18. Create MVC Controllert
-19. Create Views
-20. Add user terms
+14. Add errormessages records to that table
+15. Create models
+16. Create dataprovider
+17. Create API Controller 
+18. Add application rights
+19. Create MVC Controllert
+20. Create Views
+21. Add user terms
