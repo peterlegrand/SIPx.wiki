@@ -4,7 +4,7 @@
  4. Create changelog
  5. Add to datadictionarytables
  4. Add user terms for datadictionarytables
- 6. Add to datadictionarycolumns
+ 6. [Add new DataDictionaryColumns](https://github.com/peterlegrand/SIPx/wiki/Script-for-new-columns-in-DataDictionaryColumns)
  7. Populate if master data
  8. Extract DB script (skip UDF and Stored procedure.) That is, start at Address till procedure
  9. Copy into source code
