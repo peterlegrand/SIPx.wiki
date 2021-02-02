@@ -10,15 +10,16 @@
  9. Copy into source code
 10. Extract master data
 11. Add master data to source
-12. [Create SP](https://github.com/peterlegrand/SIPx/wiki/Create-SP)
-13. Add terms for error messages
-14. Add errormessages records to that table
-15. Create models
-16. Create dataprovider
-17. Create API Controller 
-18. Add application rights
-19. Create MVC Controllert
-20. Create Views
-21. [Add UIterms](https://github.com/peterlegrand/SIPx/wiki/Add-UIterms)  
-22. Add menu option  
-23. Add images
+12. Add screens in MVCUIScreen table
+13. [Create SP](https://github.com/peterlegrand/SIPx/wiki/Create-SP)
+14. Add terms for error messages
+15. Add errormessages records to that table
+16. Create models
+17. Create dataprovider
+18. Create API Controller 
+19. Add application rights
+20. Create MVC Controllert
+21. Create Views
+22. [Add UIterms](https://github.com/peterlegrand/SIPx/wiki/Add-UIterms)  
+23. Add menu option  
+24. Add images
