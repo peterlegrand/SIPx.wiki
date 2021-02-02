@@ -1,6 +1,6 @@
 [usp_**ABC**CreatePost](https://github.com/peterlegrand/SIPx/wiki/usp_ABCCreatePost)  
 [usp_**ABC**CreatePostCheck](https://github.com/peterlegrand/SIPx/wiki/usp_ABCCreatePostCheck)  
-usp_**ABC**IndexGet  
+[usp_**ABC**IndexGet](https://github.com/peterlegrand/SIPx/wiki/usp_ABCIndexGet)  
 usp_**ABC**UpdateGet  
 [usp_**ABC**UpdatePost](https://github.com/peterlegrand/SIPx/wiki/usp_ABCUpdatePost)  
 usp_**ABC**UpdatePostCheck  (similar to createpostcheck)  
