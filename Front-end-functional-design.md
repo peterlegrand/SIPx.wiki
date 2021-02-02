@@ -17,7 +17,7 @@ These screens would have the following structure:
 Example of this is shown below.  
 ![dashboardsample](https://user-images.githubusercontent.com/29529851/106547464-d7097b80-653f-11eb-94bb-b92c10977eb9.png)
 # Front  
-![Front](https://user-images.githubusercontent.com/29529851/106547964-c1488600-6540-11eb-8252-341084b96ba6.png)
+![Front](https://user-images.githubusercontent.com/29529851/106549475-9e6ba100-6543-11eb-98de-15e129c7a3b4.png)
 
 In addition to the home, below are the extra and different functions explained:  
 1. Global search: Will include all entities such as content, people, workflows, .... Also, the information shown depends on the security level of the user. With the dropdown next to it, you can select global or specific search such as search for only people. 
@@ -25,8 +25,11 @@ In addition to the home, below are the extra and different functions explained:
 3. Preferences: will redirect to a screen where settings such as user language can be set. Also, the personal dashboard can be created, and the personal menu can be adjusted.  
 3. Logout  
 4. General menu  Will be different from the home general menu.  
-5. User menu: this will have many options such as create (content, people, organizations, projects) calendars, todo lists, ... Most of these will redirect to other pages. Exception is the searchboxes which will not redirect but let you search directly the result instead will be shown in a new page.  
+5. Add favorites: basically, any page including for example specific content can be added you your favorites. Next, favorites can then be added to the user menu.  
+6. Readlog: every page is logged when the user has seen it. With this hyperlink you can see who has seen it when. It will give a pop up.
+7. ChangeLog: any change in content, workflows, and other data is tracked. With this hyperlink a pop up will show the changes made to the data. It is not shown on every screen. Only on specific screens such as specific content, workflow, people, organization....  
+8. User menu: this will have many options such as create (content, people, organizations, projects) calendars, todo lists, ... Most of these will redirect to other pages. Exception is the searchboxes which will not redirect but let you search directly the result instead will be shown in a new page.  
 ![UserMenuSample](https://user-images.githubusercontent.com/29529851/106548203-2c925800-6541-11eb-9ad7-2ccae49a3397.png)  
-6. Dashboard: will show personalized dashboard only showing information based on the rights of the user.
+9. Dashboard: will show personalized dashboard only showing information based on the rights of the user.
 
  
