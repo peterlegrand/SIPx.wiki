@@ -53,4 +53,30 @@ Stage type is kind of a grouping of stages. This can be used for overviews. Like
 Users will have certain roles (in general, or within organization or projects). With these roles they have certain rights in the platform. Further, if a user has a certain role, than this could impact their todo for certain processes. If a user has a certain role (for example a teacher), then he/she can assign assigments or grade assignments (depending on the definition of the process (in process templates)).  
   
 ## User  
-     
+   
+## Language  
+  
+## Setting  
+  
+## Project Matrix Type  
+  
+## Content type  
+  
+## Content type group  
+  
+## Position  
+  
+## Organization type  
+  
+## Person relation type  
+  
+## Project  
+  
+## Process template group  
+## Role group  
+  
+## User menu template  
+  
+## UI term customization  
+  
+## Screens  
