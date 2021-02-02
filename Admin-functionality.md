@@ -53,30 +53,45 @@ Stage type is kind of a grouping of stages. This can be used for overviews. Like
 Users will have certain roles (in general, or within organization or projects). With these roles they have certain rights in the platform. Further, if a user has a certain role, than this could impact their todo for certain processes. If a user has a certain role (for example a teacher), then he/she can assign assigments or grade assignments (depending on the definition of the process (in process templates)).  
   
 ## User  
+Users are the actual people who use the system.   
    
 ## Language  
+The platform includes the ISO standard list of languages. You can activate or deactivate a language. All master data, interfaces, error message, and more is available in these languages.
   
 ## Setting  
+These settings are platform wide settings. They include areas such as the Home dashboard selection, the default language and others.  
   
 ## Project Matrix Type  
+Projects can have a relation to other projects (this is something different from parent - child project relation as the matrix relation is a relation on an "equal" level. On a project type level, you can define which relations are allowed between projects.  
   
 ## Content type  
+Each content is of a certain content type. Per content type you can define several things including which classifications with their values can be assigned to the content. Also you can assign security options such as read / change and ownership rights.  
   
 ## Content type group  
+Just a grouping of content types.  
   
 ## Position  
+Besides of roles, people can have a certain position within an organization. Position don't define the rights a user has in the platform. While roles can have assigned these rights. Further, people that are not users can have a position in an organization but cannot have a role.  
   
 ## Organization type  
+Each organization is of a specific type. Per type you can set rights. Further, you can define if the related organization is an organization that participate in the platform or not. And if the organization is a legal entity or not.
   
 ## Person relation type  
+With person relation types, you can define the types of relations between persons. For example a parent is a type of a relation.  
   
 ## Project  
+Projects are an independent dimension to be used in the system. Projects can have sub projects. Projects can be related to workflow and content. And projects have users that are related to them by roles.
   
 ## Process template group  
+Just a grouping of project templates.
+  
 ## Role group  
+Just a grouping of roles.
   
 ## User menu template  
+Users will have their own menu within the platform. When the admin creates a new user, he/she can assign a user menu template to that user. The user will then use this template as a starting point for his/her own menu. This makes it easier for the user to start using the platform.
   
 ## UI term customization  
+All Meta data, UI, error messages, etc. can be customized per language. If you want to call projects something like sprint then that is possible. Also you can call it for example work call it in that case العدو if you have activated that language.
   
 ## Screens  
