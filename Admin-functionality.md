@@ -47,3 +47,10 @@ Within flows you can define which flow can happen (called condition). For exampl
 Once a flow is allowed from a certain stage, the "Flow pass" defines what the conditions are in order to change the stage to the next stage. So when the teacher has selected the student for the assignment and click assign. Then the stage will change to "Assigned" and the student can work on it.  
   
 ## Process template stage type  
+Stage type is kind of a grouping of stages. This can be used for overviews. Like on a panel of a dashboard I want to see all processes that are in a certain stage type.  
+  
+## Role  
+Users will have certain roles (in general, or within organization or projects). With these roles they have certain rights in the platform. Further, if a user has a certain role, than this could impact their todo for certain processes. If a user has a certain role (for example a teacher), then he/she can assign assigments or grade assignments (depending on the definition of the process (in process templates)).  
+  
+## User  
+     
