@@ -1,4 +1,4 @@
-The admin functionality supports the front / home as both front and home are fully configurable. Below is shown the main menu for the admin for this configuration:  
+The admin functionality supports the front / home as both front and home are fully configurable. Below is shown the main menu for the admin for this configuration. The menu still need to be rearranged.    
   
 ![Admin menu](https://user-images.githubusercontent.com/29529851/106549894-8a746f00-6544-11eb-91ed-a3d78d49b314.png)  
 Each of these menu options will be shortly explained in order to give an overview of the reach of configurability:
@@ -22,4 +22,28 @@ As shown above, you can have organizations with a parent organization. Like the 
 Person  
 Within the platform you have 2 types of persons. Persons that are users and persons that are not. Admin can manage both. Users can only manage persons that are not users. Elon Musk for example is not a user. But you might want to create this person in the platform to relate conttent to him.  
   
-Page   
+## Page  
+Page is the same as a dashboard. You can have the page that is shown at Home, or at Front. Users can create their own Page. Projects can have a page that shows all kind of information on the project.  
+### Sections  
+Sections are also called Panels (panel is the word Syncfusion uses). There are different types of panels. Such as lists, calendars and others. As an example a panel of a project page coulds show the newest content for that particular project. A calendar could show all activities for that project.  
+  
+## Project type  
+Each project is of a specific type. Based on the type, you can specify rights, also you can specify what allowed related and sub projects can be for a project of a certain type. Projects can be used (and renamed) for many things. A project could be a specific topic within education. A project could also be an activity such as cleaning up a beach this summer.  
+  
+## Process template
+This is a big part (and somehow commplicated part) of the platform. A process template is a definition of a workflow. (kind of a class of a object). 
+The following are part of the definition of a process:  
+### Process template fields  
+For a process you can define the fields that should be included. For example for an assignment you want to have fields for "Selected student", "Assignment question", "submitted text by student" , "Score", etc..  
+### Process template stages  
+A process can be in different stages. In the example of an assignment, A teacher can create the assignment, then the student can work on it. And finally the teacher can grade the assignment.
+### Process template stage field  
+Then there is the combination of stage and field. Certain fields are mandatory, shown or hidden in certain stages. For example the teacher cannot see the grade when creating the assignment, only once the student had finished the assignment the teacher can then see and fill in the grade field.  
+### Process template flows  
+Depending on the complexity different flows can be created between the stages. A stage in the assignment could be passed and failed. Based on the entered grade, the flow will go to the passed or failed stage.  
+###  Flow condition 
+Within flows you can define which flow can happen (called condition). For example to flow from create to student the assignment need to have a selected student in the student field. Thus Condition defines if a flow is allowed from a certain stage.  
+### Flow pass  
+Once a flow is allowed from a certain stage, the "Flow pass" defines what the conditions are in order to change the stage to the next stage. So when the teacher has selected the student for the assignment and click assign. Then the stage will change to "Assigned" and the student can work on it.  
+  
+## Process template stage type  
