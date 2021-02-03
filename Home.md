@@ -3,8 +3,9 @@
 
 [Internal workings of creating the database](https://github.com/peterlegrand/SIPx/wiki/Internal-workings-of-creating-the-database)  
   
-[Technology choices](https://github.com/peterlegrand/SIPx/wiki/Selected-technologies)
+[Technology choices](https://github.com/peterlegrand/SIPx/wiki/Selected-technologies)  
 
+[Table groups](https://github.com/peterlegrand/SIPx/wiki/Table-groups)
 # Front end  
 [Front end design ideas](https://github.com/peterlegrand/SIPx/wiki/Front-end-functional-design)  
 [Functionalities](https://github.com/peterlegrand/SIPx/wiki/Front-end-functionalities)
