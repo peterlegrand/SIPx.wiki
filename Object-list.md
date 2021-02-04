@@ -8,3 +8,8 @@
 [Process template](https://github.com/peterlegrand/SIPx/wiki/Process-template)    
 [Content](https://github.com/peterlegrand/SIPx/wiki/content)  
 [Content type](https://github.com/peterlegrand/SIPx/wiki/Content-type)  
+  
+
+### Links:  
+[Technical design](https://github.com/peterlegrand/SIPx/wiki/Technical-design)  
+[Home](https://github.com/peterlegrand/SIPx/wiki)  
