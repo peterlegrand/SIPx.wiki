@@ -1,5 +1,5 @@
 Project  
-Project type  
+[Project type](https://github.com/peterlegrand/SIPx/wiki/Project-type)  
 Organization  
 Organization type  
 Person  
