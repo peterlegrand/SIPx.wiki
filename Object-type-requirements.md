@@ -82,6 +82,60 @@ The people who can rate depend on the process template. No need to link roles to
 Select a contenttype if comment can be created  
   
 # Content types  
+## Rights for create / edit  
+  
+## Rights for read  
+  
+## Rights for ownership  
+  
+## Possible object relations 3. Codes for objects  
+  
+## Color and icon  
+  
+## Security level  
+  
+## Approval process  
+  
+## Can rate  
+  
+## Can comment  
+  
 # Person types  
+## Rights for create / edit  
+  
+## Rights for read  
+  
+## Rights for ownership  
+  
+## Possible object relations 3. Codes for objects  
+  
+## Color and icon  
+  
+## Security level  
+  
+## Approval process  
+  
+## Can rate  
+  
+## Can comment  
+  
 # Process templates  
+## Rights for create / edit  
+  
+## Rights for read  
+  
+## Rights for ownership  
+  
+## Possible object relations 3. Codes for objects  
+  
+## Color and icon  
+  
+## Security level  
+  
+## Approval process  
+  
+## Can rate  
+  
+## Can comment  
+  
 
