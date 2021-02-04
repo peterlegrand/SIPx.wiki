@@ -1,0 +1,12 @@
+OrganizationAddresses
+OrganizationLanguages
+OrganizationPersons
+OrganizationProperties
+OrganizationPropertyLanguages
+Organizations
+OrganizationSettings
+OrganizationTelecomPhones
+OrganizationTelecoms
+PageSectionOrganizationConditionLanguages
+PageSectionOrganizationConditions
+OrganizationClassificationValues
