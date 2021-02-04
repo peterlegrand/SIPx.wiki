@@ -43,4 +43,10 @@ The people who can rate depend on the process template. No need to link roles to
 
 ## Can comment  
 Select a contenttype if comment can be created  
+
+## Properties  
+Specify which properties are available / required / and if multiple is allowed  
+
+## Classifications  
+Specify which classifications are available / required / and if multiple is allowed  
   
