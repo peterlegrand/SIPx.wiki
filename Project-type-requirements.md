@@ -50,3 +50,5 @@ It is possible to create help information to understand what to do with project 
 [Functional design](https://github.com/peterlegrand/SIPx/wiki/Project-type-functional-design)    
 [Project type](https://github.com/peterlegrand/SIPx/wiki/Project-type)  
 [Objects](https://github.com/peterlegrand/SIPx/wiki/Object-list)  
+[Technical design](https://github.com/peterlegrand/SIPx/wiki/Technical-design)  
+[Home](https://github.com/peterlegrand/SIPx/wiki)  
