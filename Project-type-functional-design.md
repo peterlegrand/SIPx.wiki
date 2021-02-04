@@ -1,4 +1,7 @@
 # General  
+Project types are the defination / template for projects. Projects can be applied to any functionality in the software that requires grouping of information. To have the analogy to software development. Project types are kind of classes, while projects are the objects.  
+  
+# tables an fields  
 ProjectTypes contains the project type specific information.  
 ProjectTypes.CreatorId Is a link to the user who created the project type.   
 ProjectTypes.CreateDate Is the time / date that the project type was created.   
