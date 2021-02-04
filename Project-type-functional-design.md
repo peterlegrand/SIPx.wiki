@@ -1,12 +1,26 @@
-
-
-
-
-f
-
-vf
+# General  
+ProjectTypes contains the project type specific information.  
+ProjectTypes.CreatorId Is a link to the user who created the project type.   
+ProjectTypes.CreateDate Is the time / date that the project type was created.   
+ProjectTypes.ModifierId Is a link to the user who Modified last the project type.   
+ProjectTypes.ModifiedDate Is the time / date that the project type was modified.   
   
-ff
+ProjectTypeLanguages contains the project language speficic information. it can have one record per active language.  
+ProjectTypeLanguages.LanguageId a link to the active language.   
+ProjectTypeLanguages.Name The name of the project type  
+ProjectTypeLanguages.Description additional explanation on the project type in HTML format. This is besides help that is explained below  
+ProjectTypeLanguages.MouseOver  Adiditional description of the project type when the user moves the mouse over the name.  
+ProjectTypeLanguages.MenuName If somehow the project type is shown in a menu, then this is what is shown  
+
+ChangeLogProjectType... Each of the project type tables has a ChangeLog table.  
+ReadLogProjectType...CUD Each of the project type tables has a ReadLogProjectType...CUD table that indicates who has seen the exact reacord in read, update or delete screen.  
+ReadLogProjectType...List Each of the project type tables has a ReadLogProjectType...List table that indicates who has see the projec type ... table content in a list (which means they saw all the records of that table but not all details).  
+
+ProjectTypeLanguages.CreatorId Is a link to the user who created the project type.   
+ProjectTypeLanguages.CreateDate Is the time / date that the project type was created.   
+ProjectTypeLanguages.ModifierId Is a link to the user who Modified last the project type.   
+ProjectTypeLanguages.ModifiedDate Is the time / date that the project type was modified.   
+
 # Rights for create / edit ([Req.](https://github.com/peterlegrand/SIPx/wiki/Project-type-requirements#rights-for-create--edit)) 
 Add checkbox for everyone this in combination with the security level.
 In : 
