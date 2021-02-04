@@ -10,13 +10,34 @@
 [Content](https://github.com/peterlegrand/SIPx/wiki/content)  
 [Content type](https://github.com/peterlegrand/SIPx/wiki/Content-type)  
   
-
-## Supporting objects  
+# Secondary objects  
+Users  
+Roles  
+Attachments  
+Settings  
+    
+# Supporting objects  
+## Meta objects  
 DataDictionary  
-User Interface    
+  
+## User Interface    
+MVC Screens  
+Menus  
 Terminology  
+Error messages  
+Pages  
+  
+## Other objects  
+Genders  
+Icons  
 Regions  
+Countries  
 Languages  
+Positions  
+Properties  
+SortBy  
+Statuses  
+
   
 ### Links:  
 [Technical design](https://github.com/peterlegrand/SIPx/wiki/Technical-design)  
