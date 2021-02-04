@@ -1,4 +1,13 @@
-# Rights for create / edit ([Req.}9https://github.com/peterlegrand/SIPx/wiki/Project-type-requirements#rights-for-create--edit)) 
+
+
+
+
+f
+
+vf
+  
+ff
+# Rights for create / edit ([Req.](https://github.com/peterlegrand/SIPx/wiki/Project-type-requirements#rights-for-create--edit)) 
 Add checkbox for everyone this in combination with the security level.
 In : 
 ProjectTypes.IsallCanCreate: This will be copied to the project and indicated that everyone (based on security level) can create the project
@@ -55,11 +64,19 @@ Users that matches in this process template are the users that can rate this pro
 # Can comment ([Req.](https://github.com/peterlegrand/SIPx/wiki/Project-type-requirements#can-comment))  
 ProjectTypes.ContentTypeId Comments of this content type can be created. The users defined in this content type can create the comment.  
 
+# Properties ([Req.](https://github.com/peterlegrand/SIPx/wiki/Project-type-requirements#properties))  
+ProjectTypeProperties  This table will contain the properties that can be defined for the projects of this type. In the table ObjectTypePropertyStatuses it is defined it it is required, options, and if multiple property values can be selected.  
+
+# Classifications ([Req.](https://github.com/peterlegrand/SIPx/wiki/Project-type-requirements#classifications))  
+ProjectTypeClassificaitons  This table will contain the classifications that can be defined for the projects of this type. In the table ObjectTypeClassificationStatuses it is defined it it is required, options, and if multiple classificaiton values can be selected.  
+  
+# Contents  ([Req.](https://github.com/peterlegrand/SIPx/wiki/Project-type-requirements#help))  
+ProjectTypeContents will contain the link to content for help. Multiple contents can be linked. For example for different languages. Also different types of help can be created which is defined in ProjectTypeContents.ExplanationTypeId in the table ExplanationTypes.  
 ProjectTypeLanguages  
+
 ProjectTypeProperties  
 ProjectTypes  
-ProjectTypeClassifications  
-ProjectTypeContents  
+ 
 
 
 ### Links:  
