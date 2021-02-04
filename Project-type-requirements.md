@@ -44,7 +44,8 @@ Specify which properties are available / required / and if multiple is allowed
 ## Classifications  
 Specify which classifications are available / required / and if multiple is allowed  
    
-
+## Help  
+It is possible to create help information to understand what to do with project types.  
 ### Links:  
 [Functional design](https://github.com/peterlegrand/SIPx/wiki/Project-type-functional-design)    
 [Project type](https://github.com/peterlegrand/SIPx/wiki/Project-type)  
