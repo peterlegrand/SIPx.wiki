@@ -1,5 +1,6 @@
-The below image shows the core objects in the platform. Other objects could be considered core though). Also the relations between them is indicated. The arrow side represents the many relation as of 1 to many or many to many.  
-![core](https://user-images.githubusercontent.com/29529851/106846893-5df55a00-66e0-11eb-9f9c-121a4a9c26ee.png)
+The below image shows the core objects in the platform. Other objects could be considered core though). Also the relations between them is indicated. The arrow side represents the many relation as of 1 to many or many to many.   
+  
+![core](https://user-images.githubusercontent.com/29529851/106849258-f5f54280-66e4-11eb-842c-96486ec9c51c.png)  
 ## Projects  
 Projects could be used for any purpose. Maybe a better word for it could be Object though that would be confusing inside the code as C# objects are there objects.  
 # Objects  
