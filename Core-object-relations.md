@@ -54,3 +54,8 @@ A special relation between content and person is that content can refer to a per
  
 ## Person to other objects  
 Persons are related to most objects as they are creators and modifiers as users.  
+  
+Links:  
+[Object relations](https://github.com/peterlegrand/SIPx/wiki/Object-relations-relations)
+[Technical design](https://github.com/peterlegrand/SIPx/wiki/Technical-design)  
+[Home](https://github.com/peterlegrand/SIPx/wiki) 
