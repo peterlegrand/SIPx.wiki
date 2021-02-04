@@ -86,12 +86,6 @@ ProjectTypeClassificaitons  This table will contain the classifications that can
   
 # Contents  ([Req.](https://github.com/peterlegrand/SIPx/wiki/Project-type-requirements#help))  
 ProjectTypeContents will contain the link to content for help. Multiple contents can be linked. For example for different languages. Also different types of help can be created which is defined in ProjectTypeContents.ExplanationTypeId in the table ExplanationTypes.  
-ProjectTypeLanguages  
-
-ProjectTypeProperties  
-ProjectTypes  
- 
-
 
 ### Links:  
 [Requirements](https://github.com/peterlegrand/SIPx/wiki/Project-type-requirements)    
