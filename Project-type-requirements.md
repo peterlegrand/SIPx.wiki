@@ -5,6 +5,9 @@ Which roles can do this. Also can this be changed on a project level.
 
 ## Rights for read  
 Which roles can do this. Also can this be changed on a project level.  
+  
+## Rights for ownership  
+Who can change who can edit and read project  
 
 ## Possible relations  
 1. Can this project have sub  
