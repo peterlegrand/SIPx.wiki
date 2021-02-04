@@ -1,13 +1,4 @@
-ProjectTypeLanguages  
-ProjectTypeProperties  
-ProjectTypes  
-ProjectTypeChildProjectTypeLanguages  
-ProjectTypeChildProjectTypes  
-ProjectTypeClassifications  
-ProjectTypeContents  
-ProjectTypeMatrixes  
-ProjectTypeMatrixLanguages  
-  
+Project types are a template / definition for projects  
 
 ## Rights for create / edit  
 Which roles can do this. Also can this be changed on a project level.  
