@@ -94,3 +94,5 @@ ProjectTypeContents will contain the link to content for help. Multiple contents
 [Requirements](https://github.com/peterlegrand/SIPx/wiki/Project-type-requirements)    
 [Project type](https://github.com/peterlegrand/SIPx/wiki/Project-type)  
 [Objects](https://github.com/peterlegrand/SIPx/wiki/Object-list)  
+[Technical design](https://github.com/peterlegrand/SIPx/wiki/Technical-design)  
+[Home](https://github.com/peterlegrand/SIPx/wiki)  
