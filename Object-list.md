@@ -1,10 +1,10 @@
-Project  
+[Project](https://github.com/peterlegrand/SIPx/wiki/Project)  
 [Project type](https://github.com/peterlegrand/SIPx/wiki/Project-type)  
-Organization  
+[Organization](https://github.com/peterlegrand/SIPx/wiki/Organization)  
 [Organization type](https://github.com/peterlegrand/SIPx/wiki/Organization-type)  
-Person  
+[Person](https://github.com/peterlegrand/SIPx/wiki/Person)  
 [Person type](https://github.com/peterlegrand/SIPx/wiki/Person-type)   
-Process  
+[Process](https://github.com/peterlegrand/SIPx/wiki/Process)  
 [Process template](https://github.com/peterlegrand/SIPx/wiki/Process-template)    
-Content  
+[Content](https://github.com/peterlegrand/SIPx/wiki/content)  
 [Content type](https://github.com/peterlegrand/SIPx/wiki/Content-type)  
