@@ -1,17 +1,14 @@
 The below image shows the core objects in the platform. Other objects could be considered core though). Also the relations between them is indicated. The arrow side represents the many relation as of 1 to many or many to many.   
   
 ![core](https://user-images.githubusercontent.com/29529851/106849258-f5f54280-66e4-11eb-842c-96486ec9c51c.png)  
-## Projects  
-Projects could be used for any purpose. Maybe a better word for it could be Object though that would be confusing inside the code as C# objects are there objects.  
+  
 # Objects  
-## Organizations  
-This can be any participating or non participating organization. Besides, there are 2 more distinctions. Internal (like departments or classes) and external (like schools and shops)  
-## Persons  
-There are 2 types of people. Users and non users.  
-## Contents  
-Any knowledge or other information is stored in cotent  
-## Processes  
-Any interaction between users is captured in processes (also called workflow).  
+[Projects](https://github.com/peterlegrand/SIPx/wiki/Project)  
+[Organizations](https://github.com/peterlegrand/SIPx/wiki/Organization)  
+[Persons](https://github.com/peterlegrand/SIPx/wiki/Person)  
+[Contents](https://github.com/peterlegrand/SIPx/wiki/Content)    
+[Processes](https://github.com/peterlegrand/SIPx/wiki/Process)  
+ 
 # Relations between objects  
 ## Project to Project  
 There are 2 types of relations between projects and projects. Those of a hierarchical structure and those of non-hierarchical. Hierarchical is that one project can have multiple child projects. In order to have a n-m relation between projects, we have another type of relation which we call matrix relation. The difference between hierarchical and matrix relation is that more functionality can be related to the hierarchical structure. For example access rights to content related to projects. You can give access to team members or a project and all sub projects to a certain piece of content.  
