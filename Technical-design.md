@@ -8,5 +8,4 @@
 [Object relations](https://github.com/peterlegrand/SIPx/wiki/Object-relations-relations)  
     
 Links:  
-[Technical design](https://github.com/peterlegrand/SIPx/wiki/Technical-design)  
 [Home](https://github.com/peterlegrand/SIPx/wiki) 
