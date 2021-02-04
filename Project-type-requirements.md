@@ -7,7 +7,7 @@ Which roles can do this. Also can this be changed on a project level.
 Which roles can do this. Also can this be changed on a project level.  
   
 ## Rights for ownership  
-Who can change who can edit and read project  
+Who can change who can edit and read project. This should be a fixed list of roles in the project type.   
 
 ## Possible relations  
 1. Can this project have sub  
