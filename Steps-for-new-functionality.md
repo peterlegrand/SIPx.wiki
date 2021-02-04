@@ -1,5 +1,5 @@
- 1. Requirements
- 2. Design in Wiki
+ 1. [Requirements](https://github.com/peterlegrand/SIPx/wiki/Requirement-list) in wiki
+ 2. Design in Wiki 
  3. Create tables
  4. Create relations
  5. Create readlog
