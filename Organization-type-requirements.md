@@ -1,4 +1,4 @@
-Organization types are a template / definition for Organizations  
+Organization types are a type / definition for Organizations  
   
 ## Rights for create / edit  
 Which roles can do this. Also can this be changed on a organization level.  
@@ -27,8 +27,8 @@ view: Users with this level can see the Organization
 Which process will be generated in order to approve the creation of the Organization  
   
 ## Can rate  
-Can a related Organization be rated. And if so, which process template will be used for it.  
-The people who can rate depend on the process template. No need to link roles to the type for that purpose.   
+Can a related Organization be rated. And if so, which process type will be used for it.  
+The people who can rate depend on the process type. No need to link roles to the type for that purpose.   
   
 ## Can comment  
 Select a contenttype if comment can be created  
