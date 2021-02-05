@@ -1,5 +1,5 @@
 # General  
-Project types are the defination / template for projects. Projects can be applied to any functionality in the software that requires grouping of information. To have the analogy to software development. Project types are kind of classes, while projects are the objects.  
+Project types are the defination / type for projects. Projects can be applied to any functionality in the software that requires grouping of information. To have the analogy to software development. Project types are kind of classes, while projects are the objects.  
   
 # tables an fields  
 ProjectTypes contains the project type specific information.  
@@ -69,14 +69,14 @@ ProjectTypes.SecurityLevelId is copied to Projects.SecurityLevelId
 ProjectTypes.CanModifySecurityLevelId if checked then project owners can change Projects.SecurityLevelId
   
 # Approval process ([Req.](https://github.com/peterlegrand/SIPx/wiki/Project-type-requirements#approval-process))  
-ProjectTypes.ApprovalProcessTemplateId will contain the process template that is used to approve new projects of this type.  
+ProjectTypes.ApprovalProcessTypeId will contain the process type that is used to approve new projects of this type.  
 If blank than this project of this type does not need to be approved  
-Users that matches in this process template are the users that can approve this project of this type.    
+Users that matches in this process type are the users that can approve this project of this type.    
   
 # Can rate ([Req.](https://github.com/peterlegrand/SIPx/wiki/Project-type-requirements#can-comment))  
-ProjectTypes.RatingProcessTemplateId   will contain the process template that is used to rate new projects of this type.   
+ProjectTypes.RatingProcessTypeId   will contain the process type that is used to rate new projects of this type.   
 If blank then this project of this type cannot be rated   
-Users that matches in this process template are the users that can rate this project of this type.    
+Users that matches in this process type are the users that can rate this project of this type.    
       
 # Can comment ([Req.](https://github.com/peterlegrand/SIPx/wiki/Project-type-requirements#can-comment))  
 ProjectTypes.ContentTypeId Comments of this content type can be created. The users defined in this content type can create the comment.  
