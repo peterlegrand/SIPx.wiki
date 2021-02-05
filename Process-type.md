@@ -1,5 +1,5 @@
-[Requirements](https://github.com/peterlegrand/SIPx/wiki/Process-template-requirements)  
-[Functional design](https://github.com/peterlegrand/SIPx/wiki/Process-template-functional-design)     
+[Requirements](https://github.com/peterlegrand/SIPx/wiki/Process-type-requirements)  
+[Functional design](https://github.com/peterlegrand/SIPx/wiki/Process-type-functional-design)     
   
 
 ### Links:  
