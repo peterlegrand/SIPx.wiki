@@ -1,4 +1,4 @@
-For the standard objects have object types that set (force) or are as a template for the actual object. This includes:  
+For the standard objects have object types that set (force) or are as a type for the actual object. This includes:  
  1a. Rights for create / edit  
  1b. Rights for read  
  1c. Rights for ownership    
@@ -13,7 +13,7 @@ For the standard objects have object types that set (force) or are as a template
 10.  Classifications  
 
 Each of these areas is explained per object type  
-[Process template](https://github.com/peterlegrand/SIPx/wiki/Process-template)  
+[Process type](https://github.com/peterlegrand/SIPx/wiki/Process-type)  
 [Content type](https://github.com/peterlegrand/SIPx/wiki/Content-type)  
 [Person type](https://github.com/peterlegrand/SIPx/wiki/Person-type)  
 [Project type](https://github.com/peterlegrand/SIPx/wiki/Project-type)  
