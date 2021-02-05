@@ -6,7 +6,7 @@
 [Person](https://github.com/peterlegrand/SIPx/wiki/Person)  
 [Person type](https://github.com/peterlegrand/SIPx/wiki/Person-type)   
 [Process](https://github.com/peterlegrand/SIPx/wiki/Process)  
-[Process template](https://github.com/peterlegrand/SIPx/wiki/Process-template)    
+[Process type](https://github.com/peterlegrand/SIPx/wiki/Process-type)    
 [Content](https://github.com/peterlegrand/SIPx/wiki/content)  
 [Content type](https://github.com/peterlegrand/SIPx/wiki/Content-type)  
   
