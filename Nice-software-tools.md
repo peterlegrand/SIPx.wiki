@@ -1,4 +1,7 @@
 # Free software  
+The list below is what I use or used. Most of them are free and full functional. Please add if you have some good tools.
+
+## from Peter
 Screen recorder [Flashback express](https://www.flashbackrecorder.com/express/)  
 [Notepad++](https://notepad-plus-plus.org/downloads/)  
 [Microsoft Visual Studio 2019](https://visualstudio.microsoft.com/downloads/)  
@@ -22,3 +25,4 @@ Salesforce. We have a 10 license account as a non profit.
 Microsoft Teams (we have some none profit licenses for that)
 Azure (we can use for up to 400USD per month as a non profit)
 Zoom
+[Syncfusion.com](https://syncfusion.com0 as interface components
