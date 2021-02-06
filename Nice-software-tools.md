@@ -15,7 +15,6 @@ Microsoft Paint I use for screen shots.
 Skype  
 Discord  
 Libre Office  
-Microsoft Office  
 Microsoft One Drive  and Office online  
 Google Drive and Sheets  
 Salesforce. We have a 10 license account as a non profit.  
@@ -25,4 +24,13 @@ Salesforce. We have a 10 license account as a non profit.
 Microsoft Teams (we have some none profit licenses for that)
 Azure (we can use for up to 400USD per month as a non profit)
 Zoom
-[Syncfusion.com](https://syncfusion.com0 as interface components
+[Syncfusion.com](https://syncfusion.com0 as interface components  
+[Inkscape](https://inkscape.org/release/inkscape-1.0.2/) which is a free alternative for Adobe Illustrator  
+[Libre Office]() is a ebook management tool  
+[Line](https://line.me/en/download) chat program which is very popular in Asia. both windows and mobile.  
+eReader Prestigio is a mobile ereader good for ebup, mobi and pdf files
+
+# Paid software  
+Microsoft Windows   
+Microsoft Office  
+Adobe  
