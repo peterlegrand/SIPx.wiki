@@ -1,0 +1,1 @@
+I haven't figured out how a proper roleback with github works. For example if someone somehow deletes all kind of things. Same if all kind of things in github wiki and project are deleted. Need to have a plan for that.
