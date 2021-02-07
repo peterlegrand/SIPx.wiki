@@ -1,0 +1,1 @@
+How do we keep track of our progress? Should we use github project and how? I like to have as much as possible integrated but if other systems work a lot better, then I am open for suggestions.
