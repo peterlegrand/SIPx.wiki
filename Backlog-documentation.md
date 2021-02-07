@@ -16,9 +16,9 @@
 [Popup that gives back value to main window](https://github.com/peterlegrand/SIPx/wiki/Backlog-documentation-.-Front-End-.-Popup-that-gives-back-value-to-main-window)    
 [Cascading dropdown](https://github.com/peterlegrand/SIPx/wiki/Backlog-documentation-.-Front-End-.-Cascading-Dropdowns)  
 [Tree](https://github.com/peterlegrand/SIPx/wiki/Backlog-documentation-.-Front-End-.-Tree)    
-Add lines  
-Footer  
-File upload  
+[Add lines or just better Grid](https://github.com/peterlegrand/SIPx/wiki/Backlog-documentation-.-Front-End-.-Add-lines-or-just-better-Grid)  
+[Footer problem](https://github.com/peterlegrand/SIPx/wiki/Backlog-documentation-.-Front-End-.-Footer-problem)   
+[File upload](https://github.com/peterlegrand/SIPx/wiki/Backlog-documentation-.-Front-End-.-File-Upload)  
 
 # Back end  
 Upload Image and other files with API  
