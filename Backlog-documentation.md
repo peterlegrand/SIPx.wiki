@@ -26,7 +26,9 @@
 
 # Later  
 Cooperation on the same doc [See wiki](https://en.wikipedia.org/wiki/Collaborative_real-time_editor)  
-block from double update  
-Integration with Google Classroom  
-Push to FB and twitter  
-double authorization  
+[Concurrency handling](https://github.com/peterlegrand/SIPx/wiki/Backlog-documentation-.-Front-End-.-Concurrency-handling)  
+Integration with [Google Classroom](https://developers.google.com/classroom)    
+[Push to FB and twitter](https://github.com/peterlegrand/SIPx/wiki/Backlog-documentation-.-Front-End-.-Facebook-and-Twitter)    
+[Multi factor authentication](https://docs.microsoft.com/en-us/aspnet/core/security/authentication/mfa?view=aspnetcore-5.0)    
+[AI](https://github.com/peterlegrand/SIPx/wiki/Backlog-documentation-.-Front-End-.-AI)    
+
