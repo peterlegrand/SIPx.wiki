@@ -1,7 +1,7 @@
 # Strategy  
 
 # Systems  
-[Github]{https://github.com/peterlegrand/SIPx/wiki/Backlog-documentation-.-Systems-.-Github)  
+[Github](https://github.com/peterlegrand/SIPx/wiki/Backlog-documentation-.-Systems-.-Github)  
 [Backups](https://github.com/peterlegrand/SIPx/wiki/Backlog-documentation-.-Systems-.-Backup)  
 [Process: Sprints & backlogs](https://github.com/peterlegrand/SIPx/wiki/Backlog-documentation-.-Systems-.-Process:-Sprints-&-backlogs)  
 [Documentations](https://github.com/peterlegrand/SIPx/wiki/Backlog-documentation-.-Systems-.-Documentation)  
