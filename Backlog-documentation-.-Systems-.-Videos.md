@@ -1,0 +1,2 @@
+I can imagine that videos are easy as a documentation / learning teaching option. That's why I started it. I link them all in Wiki and put them in YouTube playlists. Let me know what you think. How should we approach / structure this?
+By the way, making the videos I do doesn't take much time. Less then expected.
