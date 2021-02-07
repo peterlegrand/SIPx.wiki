@@ -1,0 +1,4 @@
+I was able to upload images to the MVC server. Next I was able to change the name to a unique name and change the reference in the Rich Text Editor to this new name. But I tried to upload the image from MVC to API but had troubles with that. 
+This is somehow related to other backlog [File upload](https://github.com/peterlegrand/SIPx/wiki/Backlog-documentation-.-Front-End-.-File-Upload)  
+
+The addition is that the front end is about file upload from the client to the MVC project. This is about how to get the image from the MVC to the API project.  How can we upload a file to an API?  Tried several things but not yet successful.  
