@@ -8,6 +8,8 @@
 ## Coding  
 [Classes objects and other components of the code](https://github.com/peterlegrand/SIPx/wiki/Classes-objects-and-other-components-of-the-code)  
 
+# Backlogs 
+[Documentation](https://github.com/peterlegrand/SIPx/wiki/Backlog-documentation)
 # Front end  
 [Front end design ideas](https://github.com/peterlegrand/SIPx/wiki/Front-end-functional-design)  
 [Functionalities](https://github.com/peterlegrand/SIPx/wiki/Front-end-functionalities)  
