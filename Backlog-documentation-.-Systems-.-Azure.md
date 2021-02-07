@@ -1,0 +1,2 @@
+Need to figure out how to deploy to azure based on the non profit package with lowest use of resources. Considering to be able to start and stop services for demo purpose. 
+Later, we want to have it fully online so anonymous users can try the platform. By on a schedule restoring the demo environment we will provide a clean demo.   
