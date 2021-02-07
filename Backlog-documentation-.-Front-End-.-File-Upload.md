@@ -1,0 +1,2 @@
+Should have some possibility to upload a file and preferable multiple files.  Below is the diagram of part of the database structure with content. With version layers multiple files can be associated with content. Thus it would be nice to be able to upload multiple files. Maybe select them one by one but if more than one would be nice. And then with a single server call, upload all.  
+![files](https://user-images.githubusercontent.com/29529851/107143315-0157a080-6967-11eb-86c7-bbe6e06f7e31.png)
