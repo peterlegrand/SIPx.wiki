@@ -12,10 +12,10 @@
 [Autofill](https://github.com/peterlegrand/SIPx/wiki/Backlog-documentation-.-Front-End-.-Autofill)  
 [Autofill with select](https://github.com/peterlegrand/SIPx/wiki/Backlog-documentation-.-Front-End-.-Autofill-with-select)  
 [Partial view load triggered by javascript](https://github.com/peterlegrand/SIPx/wiki/Backlog-documentation-.-Front-End-.-Partial-view-load-triggered-by-javascript)    
-[Switch radio button based on focus]()
-Pop up  
-Cascading dropdown  
-Tree  
+[Switch radio button based on focus](https://github.com/peterlegrand/SIPx/wiki/Backlog-documentation-.-Front-End-.-Switch-radio-button-based-on-focus)  
+[Popup that gives back value to main window](https://github.com/peterlegrand/SIPx/wiki/Backlog-documentation-.-Front-End-.-Popup-that-gives-back-value-to-main-window)    
+[Cascading dropdown](https://github.com/peterlegrand/SIPx/wiki/Backlog-documentation-.-Front-End-.-Cascading-Dropdowns)  
+[Tree](https://github.com/peterlegrand/SIPx/wiki/Backlog-documentation-.-Front-End-.-Tree)    
 Add lines  
 Footer  
 File upload  
