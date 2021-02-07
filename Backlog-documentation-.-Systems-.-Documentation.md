@@ -1,0 +1,1 @@
+How should we document things? And in what system? Is github wiki ok?  
