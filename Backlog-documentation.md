@@ -25,7 +25,7 @@
 [Delete old images](https://github.com/peterlegrand/SIPx/wiki/Backlog-documentation-.-Back-End-.-Delete-old-images)  
 
 # Later  
-Cooperation on the same doc [See wiki](https://en.wikipedia.org/wiki/Collaborative_real-time_editor) 
+Cooperation on the same doc [See wiki](https://en.wikipedia.org/wiki/Collaborative_real-time_editor)  
 block from double update  
 Integration with Google Classroom  
 Push to FB and twitter  
