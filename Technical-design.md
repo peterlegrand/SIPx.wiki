@@ -1,5 +1,6 @@
 [Object lists](https://github.com/peterlegrand/SIPx/wiki/Object-list)
 
+[Database structure](https://github.com/peterlegrand/SIPx/wiki/Database-structure)
 
 [Table groups](https://github.com/peterlegrand/SIPx/wiki/Table-groups)
 
