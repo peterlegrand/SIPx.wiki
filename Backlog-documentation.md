@@ -7,6 +7,8 @@
 [Documentations](https://github.com/peterlegrand/SIPx/wiki/Backlog-documentation-.-Systems-.-Documentation)  
 [Videos](https://github.com/peterlegrand/SIPx/wiki/Backlog-documentation-.-Systems-.-Videos)  
 [Azure](https://github.com/peterlegrand/SIPx/wiki/Backlog-documentation-.-Systems-.-Azure)  
+Deployment  
+Branches  
 
 # Front end  
 [Autofill](https://github.com/peterlegrand/SIPx/wiki/Backlog-documentation-.-Front-End-.-Autofill)  
