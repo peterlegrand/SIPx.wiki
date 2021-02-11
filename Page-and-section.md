@@ -17,9 +17,10 @@ Further, there are data types (sectiondatatype):
 - Processes  
   
 Both the types and data types will be explained below:  
+# Types  
 ## Lists  
 This shows a list of any of the data types. This should show in a google style. Or google news style. Preferable the actual content of the list items need to be configurable. An example is shown for each data type:  
-![List](https://user-images.githubusercontent.com/29529851/107640431-da6dd700-6ca4-11eb-81c0-279cc378f776.png)  
+![List](https://user-images.githubusercontent.com/29529851/107642751-ddb69200-6ca7-11eb-9e84-d3f8f451c32e.png)  
 By clicking on the top line of the item in the list, it will show the full information of the that item.  
   
 ## Indexes  
@@ -37,9 +38,18 @@ A calendar can appy to 3 data types:
 - Project  
 The calendar shows processes that are marked in the process type if the process should be shown in a calendar. Next, depending if it is linked to a project, person, or organization it will show in each of these calendars.  
   
+# Data types    
+Within the data types only classification values need some additional explanation.  
 ## Classification values  
-- Persons  
-- Organization  
-- Projects  
-- Content  
-- Processes  
+For classifications, there are mainly lists and indexes.  Both will open a dashboard of that particular value or in case of the index, it will open a new index with the item clicked then showing up at the page top.  
+  
+## Persons  
+## Organization  
+## Projects  
+## Content  
+## Processes  
+  
+# Conditions  
+Per section we can define besides of the type and data type conditions. For example, we can define of the type list and of the data type projects to show only certain projects of a certain project type. In this case the condition is that only certain projects of that type are shown.  
+  
+Per section multiple conditions can apply. To start with, we apply AND. That means data needs to comply with all conditions.
