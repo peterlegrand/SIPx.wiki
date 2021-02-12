@@ -27,10 +27,11 @@ To do list of my processes
 
 ## Smaller areas  
 The above fill the full work area of the screen. The below are just shown in certain areas of the platform or play a less central role  
-User menu on left  
+[User menu on left](https://github.com/peterlegrand/SIPx/wiki/User-menu)    
 Favorites  
-Read log view  
-Change log view  
+[Read log view](https://github.com/peterlegrand/SIPx/wiki/Readlog-view)    
+[Change log view](https://github.com/peterlegrand/SIPx/wiki/Change-log-view)    
 User preference  
 Global search  
 top menu  
+[Customized multi language interface](https://github.com/peterlegrand/SIPx/wiki/Customized-multi-language-interface)    
