@@ -3,27 +3,27 @@ This document explains about the interface components for regular users (that is
 [Page and Section](https://github.com/peterlegrand/SIPx/wiki/Page-and-section)  
 [Dashboard](https://github.com/peterlegrand/SIPx/wiki/Dashboard)  
 [Create content](https://github.com/peterlegrand/SIPx/wiki/Create-content)    
-Create project  
+[Create project](https://github.com/peterlegrand/SIPx/wiki/Create-project)    
 Create non participating organization  
-Create non user  
+Create person (non user)   
 Create process  
 
 Modify content  
-Create project  
-Create non participating organization  
-Create non user  
-Create process  
+Modify project  
+Modify non participating organization  
+Modify person (non user)    
+Modify process  
 
 In general we might not want to delete any of these objecs (only change the status)  
 
 To do list of my processes  
 
-Advanced search content  
-Advanced search process  
-Advanced search person  
-Advanced search organization  
-Advanced search project  
-Advanced search classification value  
+[Advanced search content](https://github.com/peterlegrand/SIPx/wiki/Advanced-content-search)  
+[Advanced search process](https://github.com/peterlegrand/SIPx/wiki/Advanced-process-search)  
+[Advanced search person](https://github.com/peterlegrand/SIPx/wiki/Advanced-person-search)  
+[Advanced search organization](https://github.com/peterlegrand/SIPx/wiki/Advanced-organization-search)  
+[Advanced search project](https://github.com/peterlegrand/SIPx/wiki/Advanced-project-search)    
+[Advanced search classification value](https://github.com/peterlegrand/SIPx/wiki/Advanced-classification-value-search)  
 
 ## Smaller areas  
 The above fill the full work area of the screen. The below are just shown in certain areas of the platform or play a less central role  
