@@ -1,6 +1,6 @@
 As with new content, this will be 2 steps. Selection of project type after which the actual new project can be created. 
   
-![newcontent3](https://user-images.githubusercontent.com/29529851/107774258-56355580-6d71-11eb-8943-220654983cd7.png)  
+![newproject](https://user-images.githubusercontent.com/29529851/107774869-2a669f80-6d72-11eb-89e6-2a3293fd980c.png)  
 
 The above screen is not updated yet with this initial project type. Though 2 remarks:  
 1. Depending on the environment variable the system will show IDs if the environment is development and will hide the IDs when in production. This makes debugging easier.  
