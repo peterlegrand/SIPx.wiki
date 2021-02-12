@@ -2,7 +2,7 @@ This document explains about the interface components for regular users (that is
   
 [Page and Section](https://github.com/peterlegrand/SIPx/wiki/Page-and-section)  
 [Dashboard](https://github.com/peterlegrand/SIPx/wiki/Dashboard)  
-Create content  
+[Create content](https://github.com/peterlegrand/SIPx/wiki/Create-content)    
 Create project  
 Create non participating organization  
 Create non user  
