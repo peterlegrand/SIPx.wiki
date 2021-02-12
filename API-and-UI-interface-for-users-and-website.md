@@ -31,7 +31,7 @@ The above fill the full work area of the screen. The below are just shown in cer
 Favorites  
 [Read log view](https://github.com/peterlegrand/SIPx/wiki/Readlog-view)    
 [Change log view](https://github.com/peterlegrand/SIPx/wiki/Change-log-view)    
-User preference  
+[User preference](https://github.com/peterlegrand/SIPx/wiki/User-preference)    
 Global search  
 top menu  
 [Customized multi language interface](https://github.com/peterlegrand/SIPx/wiki/Customized-multi-language-interface)    
