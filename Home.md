@@ -8,6 +8,9 @@
 ## Coding  
 [Classes objects and other components of the code](https://github.com/peterlegrand/SIPx/wiki/Classes-objects-and-other-components-of-the-code)  
 
+# Team activities  
+[Meetings](https://github.com/peterlegrand/SIPx/wiki/Team-meetings-(suggested-topics-agenda-and-notes-after-meeting))    
+  
 # Backlogs 
 [Documentation](https://github.com/peterlegrand/SIPx/wiki/Backlog-documentation)
 # Front end  
