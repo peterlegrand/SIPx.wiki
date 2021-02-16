@@ -25,4 +25,13 @@ Wiki and video on how to get solution in VS / VS Code
 
 Intro of the system (Peter)
 
-Intro of some of the APIs ready to work on with and develop front end for
+Intro of some of the APIs ready to work on with and develop front end for:
+- User login
+- Front organization
+- Front content
+
+Next APIs to be prepared: 
+- Read log
+- Change log 
+- Favorites 
+- Screen terminology
