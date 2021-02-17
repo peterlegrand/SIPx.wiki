@@ -1,6 +1,7 @@
 Intro of each of us (what you want to do, how you want to work, what you want to learn ...)
 As an example for me:
-- I want to use my IT skills for a sustainable world
+- I want to use my IT skills for a sustainable world. 
+-  what is going on sustainability wise. It is not black and white.  
 - My strenght is translation of requirements into functional design and DB
 - My weekness: a lot
 - Use my strength and learn from you 
