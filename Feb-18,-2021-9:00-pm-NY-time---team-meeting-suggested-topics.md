@@ -36,3 +36,5 @@ Next APIs to be prepared:
 - Change log 
 - Favorites 
 - Screen terminology
+
+[20210218 agenda.pptx](https://github.com/peterlegrand/SIPx/files/6003473/20210218.agenda.pptx)
