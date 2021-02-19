@@ -11,6 +11,8 @@ Deployment
 Branches  
 
 # Front end  
+## Questions  
+How do you want to have the API in the following scenario: [SPA vs MVC](https://github.com/peterlegrand/SIPx/wiki/Creating-new-content)
 [Autofill](https://github.com/peterlegrand/SIPx/wiki/Backlog-documentation-.-Front-End-.-Autofill) [![youtubesmall](https://user-images.githubusercontent.com/29529851/106976151-7cb02b00-678a-11eb-8373-764032d48b05.png)](https://youtu.be/1SH2Nm3BYic) (0:41 min)   
 [Autofill with select](https://github.com/peterlegrand/SIPx/wiki/Backlog-documentation-.-Front-End-.-Autofill-with-select) [![youtubesmall](https://user-images.githubusercontent.com/29529851/106976151-7cb02b00-678a-11eb-8373-764032d48b05.png)](https://youtu.be/-vUOeKx4OVw) (1:03 min)  
 [Partial view load triggered by javascript](https://github.com/peterlegrand/SIPx/wiki/Backlog-documentation-.-Front-End-.-Partial-view-load-triggered-by-javascript) [![youtubesmall](https://user-images.githubusercontent.com/29529851/106976151-7cb02b00-678a-11eb-8373-764032d48b05.png)](https://youtu.be/8mu4L9Augu8) (2:16 min)     
