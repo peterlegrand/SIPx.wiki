@@ -1,4 +1,7 @@
-The following document shows the 2 steps on how to create new content in MVC. As I expect, this should work differently with React (As a SPA). The question thus is, how should the API be organized to support the react front end.   
+The following document shows the 2 steps on how to create new content in MVC. As I expect, this should work differently with React (As a SPA). The question thus is, how should the API be organized to support the react front end. 
+
+This same 2 step approach will also be applicable for Organization type - New Organization, Project type - new project, person type - New person.
+  
 Step 1: The user selects the type of content  
 Setp 2: The user will see the screen to enter new content based on the selection of the type  
  
