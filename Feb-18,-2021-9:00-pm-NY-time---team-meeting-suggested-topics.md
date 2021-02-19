@@ -29,7 +29,7 @@ Intro of the system (Peter)
 Intro of some of the APIs ready to work on with and develop front end for:
 - User login
 - Front organization
-- [Front content](https://github.com/peterlegrand/SIPx/wiki/Creating-new-content)
+- [Front content](https://github.com/peterlegrand/SIPx/wiki/Backlog---Build-front-end-on-Show-Content)
 - Dashboard
 
 Next APIs to be prepared: 
