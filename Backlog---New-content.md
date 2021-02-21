@@ -1,7 +1,14 @@
 # Questions for design  
 1. How should the content types be displayed as first step?  
 2. Should for display purpose of content, should the status be used as color and the type as icon or the other way around.  
+3. How should the create new content be organized?  
+  - Should some of it contain 2 columns (shown with Language)  
+  - Any suggestions on the look and feel?
+  - Any other suggestion?   
   
+# Remarks  
+- Be ware that most of the examples of screens and information shown will depend on the configuration of the admin.  
+- The actual look and feel depends on the way it will be created by the front end people with React tech  
 # Introduction  
 Creating new content consists of 2 steps:  
 1. The user selects the type of content that he/she wants to create. 
@@ -29,5 +36,19 @@ Further, at this moment, for the content type groups we can specify a sequence f
   
 # Create new content  
 
-When doing this, additional information can / and has to be filled in based on the settings for the relaated 
- content type. When creating new content, the user first have to select what type of content The 
+the second step is to create the actual content based on the selected type. Below is an example of this:  
+![ContentType04](https://user-images.githubusercontent.com/29529851/108619263-1b5cad00-7456-11eb-8bd0-211e2bb10bc1.png)  
+  
+Some general thoughts on the layout of this:  
+- It shows the type with icon  
+- It shows what the parent content is or it will show "No parent content"  
+- Based on the content type you can manually create a code for the content (or it will automatically generate it, or it will not have a code)  
+- It will have a title
+- It has the * at the end of the field to indicate it is required
+- It shows additional warning if for example no information has been filled in  
+- It has a Rich text editor that also allows to include images. Also should allow hyperlinks and maybe embedded Youtube videos  
+- It will show a couple of fixed drop downs such as Security level, Language and Status
+- It will show the related organization (the main organization of the user)  
+- It will show an optional link to a project  
+- It will show classification values  
+- It will show other attributes   
